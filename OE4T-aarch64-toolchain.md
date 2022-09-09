@@ -5,6 +5,7 @@ $ export WORKSPACE="$HOME/workspace"
 $ mkdir -p $WORKSPACE $WORKSPACE/crosstool-ng-bin
 $ cd $WORKSPACE
 $ git clone https://github.com/ichergui/crosstool-ng.git -b wip-oe4t-toolchain
+$ cd crosstool-ng
 $ ./bootstrap
 $ ./configure --prefix="$WORKSPACE"/crosstool-ng-bin
 $ make -j$(nproc)
